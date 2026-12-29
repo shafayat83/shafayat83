@@ -45,7 +45,6 @@ const shafayat = {
   name     : "Shafayat Alam",
   alias    : "@shafayat83",
   location : "Bangladesh 🇧🇩",
-  company  : "Unifix",
 
   roles: [
     "🤖 AI-Powered Vibe Coder",
